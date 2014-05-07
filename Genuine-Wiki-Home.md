@@ -1,4 +1,4 @@
-Welcome to the Genuine wiki!
+Welcome to the Genuine Wiki!
 =======
 
 Genuine GNU/Linux is a free operating system for your devices.
