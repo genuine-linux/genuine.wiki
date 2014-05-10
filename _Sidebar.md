@@ -6,7 +6,7 @@ Releases
 News
 =====
 
-## Under Development! [10/05/2014]
+### [10/05/2014] Under Development! 
 
 **Genuine GNU/Linux is under development.**
 
