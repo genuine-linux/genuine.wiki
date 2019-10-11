@@ -1,10 +1,12 @@
 Releases
 ========
 
-> Release Candidate 01.14.04: has not been released yet.
+> Release Candidate G19.10.2: has been released!!
 
 News
 =====
+
+### [02/10/2019] Genuine for Developers Released!
 
 ### [10/05/2014] Genuine Under Development! 
 
